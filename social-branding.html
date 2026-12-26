@@ -1,0 +1,483 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Social Media Designs & Branding by Khaled Eloufy — visual identities, campaigns, and scroll-stopping social content." />
+  <title>Social Media & Branding | Khaled Eloufy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <noscript>
+    <style>
+      .preloader { display: none !important; }
+      .reveal, .hero-reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+<script>try{if(sessionStorage.getItem('ke-nav')){sessionStorage.removeItem('ke-nav');document.documentElement.classList.add('ke-nav')}}catch(e){}</script>
+  <link rel="stylesheet" href="transition.css?v=1" />
+</head>
+<body>
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Page transition -->
+  <div class="ke-pt" id="kePt" aria-hidden="true">
+    <div class="ke-pt-cols"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i></div>
+    <div class="ke-pt-logo"><b>&lt;</b><div class="ke-pt-word"><span style="--n:0">K</span><span style="--n:1">H</span><span style="--n:2">A</span><span style="--n:3">L</span><span style="--n:4">E</span><span style="--n:5">D</span></div><b>/&gt;</b><div class="ke-pt-line"></div></div>
+  </div>
+  <script src="transition.js?v=2"></script>
+
+  <!-- Custom cursor -->
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="preloader" id="preloader">
+    <div id="particlePortraitCanvas" aria-hidden="true"></div>
+  </div>
+
+  <!-- Ambient background -->
+  <canvas class="particle-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-noise"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Khaled Eloufy home">
+      <span class="logo-mark">
+        <span class="logo-word" data-word="KHALED">KHALED</span>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html#home" data-page="index.html">Home</a></li>
+        <li><a class="nav-link" href="index.html#about" data-page="index.html">About</a></li>
+        <li><a class="nav-link" href="social-branding.html" data-page="social-branding.html">Social &amp; Branding</a></li>
+        <li><a class="nav-link" href="web-development.html" data-page="web-development.html">Web &amp; Development</a></li>
+        <li><a class="nav-link nav-link-cta" href="index.html#contact" data-page="index.html">Let's Talk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero section">
+      <div class="container">
+        <div class="page-hero-inner">
+          <p class="eyebrow hero-reveal">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">Portfolio / Creative Work</span>
+          </p>
+          <h1 class="page-hero-title hero-reveal">
+            <span class="title-line split-text">Social Media</span>
+            <span class="title-line title-line-accent split-text">&amp; Branding.</span>
+          </h1>
+          <p class="page-hero-lead hero-reveal">
+            A unified showcase of brand identity, social media designs, and advertising visuals &mdash; crafted to capture attention, tell stories, and build memorable brands.
+          </p>
+          <div class="page-hero-meta hero-reveal">
+            <div class="page-meta-item">
+              <span class="page-meta-num">01</span>
+              <span class="page-meta-label">Brand Identity</span>
+            </div>
+            <div class="page-meta-item">
+              <span class="page-meta-num">02</span>
+              <span class="page-meta-label">Social Media</span>
+            </div>
+            <div class="page-meta-item">
+              <span class="page-meta-num">03</span>
+              <span class="page-meta-label">Advertising</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-hero-bg-text" aria-hidden="true">BRAND</div>
+    </section>
+
+    <!-- ==================== COMBINED BRANDING + SOCIAL ==================== -->
+    <section class="section branding-social" id="social-branding">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-heading-left">
+            <p class="eyebrow reveal">
+              <span class="eyebrow-line"></span>
+              <span class="eyebrow-text">Social Media &amp; Branding</span>
+            </p>
+            <h2 class="section-title reveal">
+              <span class="title-line split-text">Brands that</span>
+              <span class="title-line title-line-accent split-text">get noticed.</span>
+            </h2>
+          </div>
+          <p class="section-lead reveal">
+            From visual identity systems to scroll-stopping social content &mdash; every piece is designed with purpose and personality.
+          </p>
+        </div>
+
+        <div class="branding-grid branding-grid-merged">
+          <div class="branding-showcase reveal">
+            <div class="brand-collage">
+              <div class="brand-collage-main tilt-card">
+                <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20235946.png" alt="Brand identity design showcase" class="brand-img" loading="lazy" />
+                <div class="brand-collage-overlay">
+                  <span class="brand-collage-label">Visual Identity</span>
+                </div>
+              </div>
+              <div class="brand-collage-side">
+                <div class="brand-collage-small tilt-card">
+                  <img src="Social%20Media%20Designs/bb6c51dd-4d0a-41ef-8503-a05c2e7adc00.png" alt="Branding design sample" class="brand-img" loading="lazy" />
+                </div>
+                <div class="brand-collage-small tilt-card">
+                  <img src="Social%20Media%20Designs/dcb7161e-28c8-4e02-b572-c3b3e485a8a4.png" alt="Brand visual sample" class="brand-img" loading="lazy" />
+                </div>
+              </div>
+              <div class="brand-floating-tag tag-a">
+                <span class="tag-dot"></span> Brand Strategy
+              </div>
+              <div class="brand-floating-tag tag-b">
+                <span class="tag-dot"></span> Social Content
+              </div>
+            </div>
+          </div>
+
+          <div class="branding-content">
+            <p class="branding-kicker reveal">One identity. Every platform.</p>
+            <h3 class="branding-headline reveal">A strong brand lives in the <span class="text-accent">details</span>.</h3>
+            <p class="branding-text reveal">
+              I design cohesive brand identities and social media visuals that work together as one powerful system. From logos and visual direction to posts and campaigns, every design is built to communicate clearly and leave a lasting impression.
+            </p>
+
+            <div class="branding-services">
+              <div class="brand-service reveal">
+                <div class="brand-service-num">01</div>
+                <div class="brand-service-body">
+                  <h4>Logo &amp; Visual Identity</h4>
+                  <p>Distinctive marks and identity systems that define the brand.</p>
+                </div>
+              </div>
+              <div class="brand-service reveal">
+                <div class="brand-service-num">02</div>
+                <div class="brand-service-body">
+                  <h4>Social Media Designs</h4>
+                  <p>Eye-catching posts and creatives tailored for engagement.</p>
+                </div>
+              </div>
+              <div class="brand-service reveal">
+                <div class="brand-service-num">03</div>
+                <div class="brand-service-body">
+                  <h4>Advertising &amp; Campaigns</h4>
+                  <p>Bold campaign visuals designed to grab attention and drive action.</p>
+                </div>
+              </div>
+              <div class="brand-service reveal">
+                <div class="brand-service-num">04</div>
+                <div class="brand-service-body">
+                  <h4>Brand Consistency</h4>
+                  <p>A unified look and feel across every touchpoint and platform.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-block">
+          <div class="gallery-block-head reveal">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span class="eyebrow-text">The Work</span>
+              </p>
+              <h3 class="gallery-block-title split-text">Social media &amp; brand designs</h3>
+            </div>
+            <p class="gallery-block-lead">A collection of social posts, campaigns, and creative visuals.</p>
+          </div>
+
+          <div class="gallery-filter reveal" id="galleryFilter">
+            <button class="filter-btn active" data-filter="all">All Work</button>
+            <button class="filter-btn" data-filter="post">Posts &amp; Ads</button>
+            <button class="filter-btn" data-filter="creative">Creative Concepts</button>
+          </div>
+
+          <div class="gallery-grid" id="socialGallery">
+            <article class="gallery-item reveal" data-category="creative">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20235946.png" data-caption="Creative visual concept">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20235946.png" alt="Social media design - creative visual concept" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Creative</span>
+                    <h3 class="gallery-title">Visual Concept</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/bb6c51dd-4d0a-41ef-8503-a05c2e7adc00.png" data-caption="Social media campaign design">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/bb6c51dd-4d0a-41ef-8503-a05c2e7adc00.png" alt="Social media campaign design" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Campaign</span>
+                    <h3 class="gallery-title">Brand Campaign</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/dcb7161e-28c8-4e02-b572-c3b3e485a8a4.png" data-caption="Advertising visual design">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/dcb7161e-28c8-4e02-b572-c3b3e485a8a4.png" alt="Advertising visual design" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Advertising</span>
+                    <h3 class="gallery-title">Ad Visual</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20234007.png" data-caption="Social media post design">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20234007.png" alt="Social media post design 1" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Social Post</span>
+                    <h3 class="gallery-title">Post Design</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20234200.png" data-caption="Social media post design">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20234200.png" alt="Social media post design 2" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Social Post</span>
+                    <h3 class="gallery-title">Post Design</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="creative">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20234333.png" data-caption="Creative social concept">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20234333.png" alt="Creative social concept 1" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Creative</span>
+                    <h3 class="gallery-title">Creative Concept</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20234557.png" data-caption="Promotional design">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20234557.png" alt="Promotional design" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Promotion</span>
+                    <h3 class="gallery-title">Promo Design</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="creative">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20234718.png" data-caption="Creative visual">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20234718.png" alt="Creative visual 2" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Creative</span>
+                    <h3 class="gallery-title">Visual Piece</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20234752.png" data-caption="Social media design">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20234752.png" alt="Social media design 5" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Social Post</span>
+                    <h3 class="gallery-title">Post Design</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20235114.png" data-caption="Advertising post">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20235114.png" alt="Advertising post" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Advertising</span>
+                    <h3 class="gallery-title">Ad Creative</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="creative">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-19%20235245.png" data-caption="Creative campaign visual">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-19%20235245.png" alt="Creative campaign visual" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Creative</span>
+                    <h3 class="gallery-title">Campaign Visual</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="post">
+              <button class="gallery-card" data-lightbox="Social%20Media%20Designs/Screenshot%202026-12-20%20000120.png" data-caption="Social media promotion">
+                <div class="gallery-media">
+                  <img src="Social%20Media%20Designs/Screenshot%202026-12-20%20000120.png" alt="Social media promotion" loading="lazy" />
+                </div>
+                <div class="gallery-overlay">
+                  <div class="gallery-overlay-inner">
+                    <span class="gallery-tag">Promotion</span>
+                    <h3 class="gallery-title">Social Promo</h3>
+                    <span class="gallery-cta">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+                  </div>
+                </div>
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <div class="page-cta reveal">
+          <div>
+            <p class="page-cta-kicker">Need a brand that stands out?</p>
+            <h3 class="page-cta-title split-text">Let's build your visual identity.</h3>
+          </div>
+          <a class="btn btn-primary magnetic" href="index.html#contact">
+            <span class="btn-text">Start a Project</span>
+            <span class="btn-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-text">
+                    <p class="footer-name">
+            <span class="logo-word logo-word-footer" data-word="KHALED">KHALED</span>
+          </p>
+          <p class="footer-tagline">Beyond Design. Beyond Ordinary.<br><span class="text-accent">Creating with Purpose.</span></p>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="social-branding.html">Social &amp; Branding</a>
+        <a href="web-development.html">Web &amp; Development</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footerYear"></span> Khaled Eloufy. All rights reserved.</p>
+        <a class="back-to-top magnetic" href="#" id="backToTop" aria-label="Back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15 19 8 12l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="three.min.js"></script>
+  <script src="portrait-data.js?v=12"></script>
+  <script src="preloader.js?v=16"></script>
+  <script src="motion.js?v=13"></script>
+  <script src="script.js?v=13"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

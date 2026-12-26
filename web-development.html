@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Web Design & Development projects by Khaled Eloufy — modern websites, landing pages, and UI/UX interfaces." />
+  <title>Web Design & Development | Khaled Eloufy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600;700&family=Sora:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <noscript>
+    <style>
+      .preloader { display: none !important; }
+      .reveal, .hero-reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+<script>try{if(sessionStorage.getItem('ke-nav')){sessionStorage.removeItem('ke-nav');document.documentElement.classList.add('ke-nav')}}catch(e){}</script>
+  <link rel="stylesheet" href="transition.css?v=1" />
+</head>
+<body>
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Page transition -->
+  <div class="ke-pt" id="kePt" aria-hidden="true">
+    <div class="ke-pt-cols"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i></div>
+    <div class="ke-pt-logo"><b>&lt;</b><div class="ke-pt-word"><span style="--n:0">K</span><span style="--n:1">H</span><span style="--n:2">A</span><span style="--n:3">L</span><span style="--n:4">E</span><span style="--n:5">D</span></div><b>/&gt;</b><div class="ke-pt-line"></div></div>
+  </div>
+  <script src="transition.js?v=2"></script>
+
+  <!-- Custom cursor -->
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="preloader" id="preloader">
+    <div id="particlePortraitCanvas" aria-hidden="true"></div>
+  </div>
+
+  <!-- Ambient background -->
+  <canvas class="particle-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-noise"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Khaled Eloufy home">
+      <span class="logo-mark">
+        <span class="logo-word" data-word="KHALED">KHALED</span>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html#home" data-page="index.html">Home</a></li>
+        <li><a class="nav-link" href="index.html#about" data-page="index.html">About</a></li>
+        <li><a class="nav-link" href="social-branding.html" data-page="social-branding.html">Social &amp; Branding</a></li>
+        <li><a class="nav-link" href="web-development.html" data-page="web-development.html">Web &amp; Development</a></li>
+        <li><a class="nav-link nav-link-cta" href="index.html#contact" data-page="index.html">Let's Talk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero section">
+      <div class="container">
+        <div class="page-hero-inner">
+          <p class="eyebrow hero-reveal">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">Portfolio / Development</span>
+          </p>
+          <h1 class="page-hero-title hero-reveal">
+            <span class="title-line split-text">Web Design</span>
+            <span class="title-line title-line-accent split-text">&amp; Development.</span>
+          </h1>
+          <p class="page-hero-lead hero-reveal">
+            Modern websites, landing pages, and user interfaces &mdash; designed with creativity and built with clean, secure code.
+          </p>
+          <div class="page-hero-meta hero-reveal">
+            <div class="page-meta-item">
+              <span class="page-meta-num">01</span>
+              <span class="page-meta-label">UI / UX</span>
+            </div>
+            <div class="page-meta-item">
+              <span class="page-meta-num">02</span>
+              <span class="page-meta-label">Landing Pages</span>
+            </div>
+            <div class="page-meta-item">
+              <span class="page-meta-num">03</span>
+              <span class="page-meta-label">Secure Build</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-hero-bg-text" aria-hidden="true">WEB</div>
+    </section>
+
+    <!-- ==================== WEB PROJECTS ==================== -->
+    <section class="section web web-page" id="web">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-heading-left">
+            <p class="eyebrow reveal">
+              <span class="eyebrow-line"></span>
+              <span class="eyebrow-text">Featured Projects</span>
+            </p>
+            <h2 class="section-title reveal">
+              <span class="title-line split-text">Digital experiences,</span>
+              <span class="title-line title-line-accent split-text">built to perform.</span>
+            </h2>
+          </div>
+          <p class="section-lead reveal">
+            Each project is crafted to balance visual impact, usability, and solid engineering.
+          </p>
+        </div>
+
+        <div class="web-showcase">
+          <article class="web-project reveal">
+            <button class="web-project-media tilt-card" data-lightbox="Web%20Design%20%26%20Development/645ca0b2-9d02-421b-9b85-9738c25fbafe.png" data-caption="Modern web interface design">
+              <div class="web-browser-bar">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url">nova-portfolio-7.vercel.app</span>
+              </div>
+              <div class="web-media-wrap">
+                <img src="Web%20Design%20%26%20Development/645ca0b2-9d02-421b-9b85-9738c25fbafe.png" alt="Web design project - modern interface" class="web-img" loading="lazy" />
+                <div class="web-media-overlay">
+                  <span class="web-view-btn">View Full Project</span>
+                </div>
+              </div>
+            </button>
+            <div class="web-project-info">
+              <div class="web-project-meta">
+                <span class="web-index">01</span>
+                <span class="web-tag">UI/UX &bull; Web Design</span>
+              </div>
+              <h3 class="web-project-title">Modern Web Experience</h3>
+              <p class="web-project-desc">A clean, user-focused web interface designed for clarity, engagement, and a polished digital presence.</p>
+              <a class="visit-site-link magnetic" href="https://nova-portfolio-7.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Modern Web Experience website">
+                <span>Visit Website</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="web-project reveal">
+            <button class="web-project-media tilt-card" data-lightbox="Web%20Design%20%26%20Development/682319a0-d019-4e29-930b-c4ed049790bd.png" data-caption="Landing page design">
+              <div class="web-browser-bar">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url">maqam-coffee.vercel.app</span>
+              </div>
+              <div class="web-media-wrap">
+                <img src="Web%20Design%20%26%20Development/682319a0-d019-4e29-930b-c4ed049790bd.png" alt="Web design project - landing page" class="web-img" loading="lazy" />
+                <div class="web-media-overlay">
+                  <span class="web-view-btn">View Full Project</span>
+                </div>
+              </div>
+            </button>
+            <div class="web-project-info">
+              <div class="web-project-meta">
+                <span class="web-index">02</span>
+                <span class="web-tag">Landing Page &bull; Development</span>
+              </div>
+              <h3 class="web-project-title">Landing Page Concept</h3>
+              <p class="web-project-desc">A high-impact landing page built to communicate value fast and turn visitors into action-takers.</p>
+              <a class="visit-site-link magnetic" href="https://maqam-coffee.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Landing Page Concept website">
+                <span>Visit Website</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="web-project reveal">
+            <button class="web-project-media tilt-card" data-lightbox="Web%20Design%20%26%20Development/c6687307-3408-49f0-af3d-9a24fae7444f.png" data-caption="Digital interface design">
+              <div class="web-browser-bar">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url">malaz-coffee.vercel.app</span>
+              </div>
+              <div class="web-media-wrap">
+                <img src="Web%20Design%20%26%20Development/c6687307-3408-49f0-af3d-9a24fae7444f.png" alt="Web design project - digital interface" class="web-img" loading="lazy" />
+                <div class="web-media-overlay">
+                  <span class="web-view-btn">View Full Project</span>
+                </div>
+              </div>
+            </button>
+            <div class="web-project-info">
+              <div class="web-project-meta">
+                <span class="web-index">03</span>
+                <span class="web-tag">UI Design &bull; Creative Web</span>
+              </div>
+              <h3 class="web-project-title">Digital Interface</h3>
+              <p class="web-project-desc">A bold digital interface blending visual craft with thoughtful structure for a memorable user experience.</p>
+              <a class="visit-site-link magnetic" href="https://malaz-coffee.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Digital Interface website">
+                <span>Visit Website</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="web-services reveal">
+          <div class="web-service-pill">
+            <span class="pill-icon">&#9670;</span>
+            <span>Responsive Websites</span>
+          </div>
+          <div class="web-service-pill">
+            <span class="pill-icon">&#9670;</span>
+            <span>Landing Pages</span>
+          </div>
+          <div class="web-service-pill">
+            <span class="pill-icon">&#9670;</span>
+            <span>UI / UX Interfaces</span>
+          </div>
+          <div class="web-service-pill">
+            <span class="pill-icon">&#9670;</span>
+            <span>Secure Development</span>
+          </div>
+          <div class="web-service-pill">
+            <span class="pill-icon">&#9670;</span>
+            <span>Front-End Development</span>
+          </div>
+        </div>
+
+        <div class="page-cta reveal">
+          <div>
+            <p class="page-cta-kicker">Have a project in mind?</p>
+            <h3 class="page-cta-title split-text">Let's build something powerful.</h3>
+          </div>
+          <a class="btn btn-primary magnetic" href="index.html#contact">
+            <span class="btn-text">Start a Project</span>
+            <span class="btn-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-text">
+                    <p class="footer-name">
+            <span class="logo-word logo-word-footer" data-word="KHALED">KHALED</span>
+          </p>
+          <p class="footer-tagline">Beyond Design. Beyond Ordinary.<br><span class="text-accent">Creating with Purpose.</span></p>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="social-branding.html">Social &amp; Branding</a>
+        <a href="web-development.html">Web &amp; Development</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footerYear"></span> Khaled Eloufy. All rights reserved.</p>
+        <a class="back-to-top magnetic" href="#" id="backToTop" aria-label="Back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15 19 8 12l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="three.min.js"></script>
+  <script src="portrait-data.js?v=12"></script>
+  <script src="preloader.js?v=16"></script>
+  <script src="motion.js?v=13"></script>
+  <script src="script.js?v=13"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
