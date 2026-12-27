@@ -16,7 +16,7 @@
       .reveal, .hero-reveal { opacity: 1 !important; transform: none !important; }
     </style>
   </noscript>
-<script>try{if(sessionStorage.getItem('ke-nav')){sessionStorage.removeItem('ke-nav');document.documentElement.classList.add('ke-nav')}}catch(e){}</script>
+<script src="nav-flag.js"></script>
   <link rel="stylesheet" href="transition.css?v=1" />
   <link rel="stylesheet" href="wow.css" />
 </head>
@@ -431,16 +431,7 @@
   <script src="preloader.js?v=17"></script>
   <script src="motion.js?v=17"></script>
   <script src="script.js?v=17"></script>
-<script>
-    (() => {
-      const h = document.querySelector('.hero');
-      if (!h || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      h.addEventListener('pointermove', e => {
-        h.style.setProperty('--px', e.clientX / innerWidth - .5);
-        h.style.setProperty('--py', e.clientY / innerHeight - .5);
-      }, { passive: true });
-    })();
-  </script>
+<script src="hero-parallax.js"></script>
   <script src="wow.js?v=19"></script>
 </body>
 </html>
