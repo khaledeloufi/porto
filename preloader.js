@@ -58,8 +58,8 @@
 
   const isSmall = window.innerWidth < 768 || (navigator.hardwareConcurrency || 4) <= 4;
   const isMid = window.innerWidth < 1024;
-  const TARGET_COUNT = isSmall ? 6500 : (isMid ? 11000 : 15000);
-  const SAMPLE_HEIGHT = isSmall ? 280 : 460;
+  const TARGET_COUNT = isSmall ? 15000 : (isMid ? 28000 : 42000);
+  const SAMPLE_HEIGHT = isSmall ? 360 : 600;
 
   let renderer, scene, camera, geometry, material, rafId = 0;
   let disposed = false;
@@ -337,12 +337,12 @@
       gl_Position = projectionMatrix * mv;
 
       float depthScale = 9.0 / max(-mv.z, 1.0);
-      gl_PointSize = clamp(aSize * uPixelRatio * depthScale * (1.0 + hot * 0.9), 1.0, 10.0);
+      gl_PointSize = clamp(aSize * uPixelRatio * depthScale * mix(1.0, 0.86, e) * (1.0 + hot * 0.9), 0.9, 9.0);
 
       vec3 lime = vec3(0.776, 0.941, 0.416);
       vColor = mix(lime, aColor, e * e);
       vColor = mix(vColor, lime, clamp(hot + push, 0.0, 1.0));
-      vAlpha = mix(0.72, 0.3 + aBrightness * 0.55, e) * (1.0 - passed);
+      vAlpha = mix(0.72, 0.08 + aBrightness * 1.05, e) * (1.0 - passed);
     }
   `;
 
@@ -540,6 +540,13 @@
     ctx.drawImage(img, 0, 0, sw, sh);
     const data = ctx.getImageData(0, 0, sw, sh).data;
 
+    // Luminance map for subtle sharpening — makes eyes, hair and facial edges read crisply
+    const lumMap = new Float32Array(sw * sh);
+    for (let p = 0; p < sw * sh; p++) {
+      const i = p * 4;
+      lumMap[p] = (0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2]) / 255;
+    }
+
     // Bounding box of the person (skip transparent margin)
     let minX = sw, minY = sh, maxX = 0, maxY = 0;
     const candidates = [];
@@ -595,10 +602,17 @@
       const px = (i / 4) % sw;
       const py = Math.floor((i / 4) / sw);
       const r = data[i] / 255;
-      const g = data[i + 1] / 255;
       const b = data[i + 2] / 255;
-      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-      const bright = 0.18 + Math.pow(lum, 0.82) * 0.82;
+      const lum = lumMap[py * sw + px];
+      const avg = (
+        lumMap[py * sw + Math.max(0, px - 1)] +
+        lumMap[py * sw + Math.min(sw - 1, px + 1)] +
+        lumMap[Math.max(0, py - 1) * sw + px] +
+        lumMap[Math.min(sh - 1, py + 1) * sw + px]
+      ) * 0.25;
+      const sharp = Math.min(1, Math.max(0, lum + (lum - avg) * 0.9));
+      const tone = Math.min(1, Math.max(0, (sharp - 0.48) * 1.55 + 0.5));
+      const bright = 0.08 + Math.pow(tone, 1.05) * 0.95;
 
       const jx = (Math.random() - 0.5) * 0.65;
       const jy = (Math.random() - 0.5) * 0.65;
@@ -615,15 +629,15 @@
       targets[p3 + 2] = (bright - 0.5) * 0.2;
 
       const warm = (r - b) * 0.12;
-      colors[p3] = Math.min(1, 0.86 + lum * 0.14 + warm);
-      colors[p3 + 1] = Math.min(1, 0.88 + lum * 0.12);
-      colors[p3 + 2] = Math.min(1, 0.9 + lum * 0.1 - warm * 0.5);
+      colors[p3] = Math.min(1, 0.84 + tone * 0.16 + warm);
+      colors[p3 + 1] = Math.min(1, 0.86 + tone * 0.14);
+      colors[p3 + 2] = Math.min(1, 0.88 + tone * 0.12 - warm * 0.5);
 
       seeds[p3] = Math.random();
       seeds[p3 + 1] = Math.random();
       seeds[p3 + 2] = Math.random();
 
-      sizes[n] = 1.2 + bright * 1.8;
+      sizes[n] = 0.95 + bright * 2.4;
       brights[n] = bright;
       delays[n] = Math.min(0.32, (1 - radial) * 0.16 + Math.random() * 0.16);
       n++;

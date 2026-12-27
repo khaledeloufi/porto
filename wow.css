@@ -1,0 +1,78 @@
+/* WOW LAYER: additions only, load after the other stylesheets */
+
+/* 1) cinematic story */
+.kx-story { height: 420vh; position: relative; z-index: 2; background: #07090b; }
+.kx-screen { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.kx-screen::before { content: ''; position: absolute; inset: 0; opacity: .5;
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 4px); pointer-events: none; }
+.kx-ch { position: absolute; inset: 0; visibility: hidden; }
+.kx-giant { position: absolute; top: 46%; left: 0; width: 100%; text-align: center; white-space: nowrap; pointer-events: none;
+  font: 400 27vw/1 'Archivo Black', Impact, sans-serif; color: transparent; -webkit-text-stroke: 1.5px rgba(198,240,106,.22); }
+.kx-art { position: absolute; left: 38%; right: 0; top: 0; bottom: 0; perspective: 1300px; transform-style: preserve-3d; }
+.kx-fan, .kx-win, .kx-vault { position: absolute; left: 50%; top: 50%; }
+.kx-fan { width: min(19vw, 290px); aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px;
+  border: 1px solid rgba(255,255,255,.16); box-shadow: 0 40px 80px rgba(0,0,0,.6); }
+.kx-win { width: min(40vw, 620px); margin: 0; border-radius: 14px; overflow: hidden; background: #171a20;
+  border: 1px solid rgba(198,240,106,.3); box-shadow: -30px 40px 80px rgba(0,0,0,.65); }
+.kx-win b { display: flex; gap: 7px; padding: 11px 14px; }
+.kx-win i { width: 9px; height: 9px; border-radius: 50%; background: #c6f06a; opacity: .5; }
+.kx-win img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.kx-vault { width: min(40vw, 460px); aspect-ratio: 200 / 220; translate: -50% -50%; }
+.kx-vault canvas, .kx-vault svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.kx-vault canvas { -webkit-mask: radial-gradient(closest-side, #000 55%, transparent); mask: radial-gradient(closest-side, #000 55%, transparent); }
+.kx-vault path { fill: none; stroke: #c6f06a; stroke-width: 2; stroke-dasharray: 1; stroke-dashoffset: 1;
+  filter: drop-shadow(0 0 8px rgba(198,240,106,.8)); }
+.kx-vault path:last-child { stroke-width: 7; stroke-linecap: round; }
+.kx-laser { position: absolute; left: 0; right: 0; height: 2px; background: #c6f06a; box-shadow: 0 0 18px 3px #c6f06a; animation: kx-laser 3s ease-in-out infinite alternate; }
+@keyframes kx-laser { from { top: 8%; } to { top: 90%; } }
+.kx-copy { position: absolute; z-index: 9; left: max(24px, 6vw); top: 50%; translate: 0 -50%; max-width: 440px; }
+.kx-copy small { color: #c6f06a; font: 700 13px monospace; letter-spacing: .3em; text-transform: uppercase; }
+.kx-copy h2 { font-size: clamp(34px, 4.6vw, 68px); line-height: 1.05; margin: 16px 0; color: #f5f5f1; }
+.kx-copy h2 em { font-style: normal; color: #c6f06a; }
+.kx-copy p { color: #a6aab2; margin-bottom: 24px; }
+.kx-copy a { display: inline-block; padding: 13px 24px; border-radius: 99px; background: #c6f06a; color: #0b0d10; font-weight: 700; }
+.kx-hud { position: absolute; bottom: 26px; left: 50%; translate: -50% 0; width: min(520px, 88vw); display: flex; justify-content: space-between;
+  font: 700 11px monospace; letter-spacing: .25em; text-transform: uppercase; color: #6f747d; }
+.kx-hud span.on { color: #c6f06a; }
+.kx-hud u { position: absolute; left: 0; right: 0; top: -12px; height: 2px; background: rgba(255,255,255,.1); }
+.kx-hud i { display: block; height: 100%; background: #c6f06a; transform-origin: left; transform: scaleX(0); }
+@media (max-width: 760px) {
+  .kx-art { left: 0; bottom: 44%; top: 6%; }
+  .kx-fan { width: 40vw; }
+  .kx-win { width: 74vw; }
+  .kx-vault { width: 58vw; }
+  .kx-copy { top: auto; bottom: 76px; translate: none; left: 24px; right: 24px; text-align: center; margin: auto; }
+  .kx-copy h2 { font-size: 32px; margin: 10px 0; }
+  .kx-copy p { margin-bottom: 14px; }
+}
+.kx-static, .kx-static .kx-screen { height: auto; position: static; }
+.kx-static .kx-ch { position: relative; height: 100vh; visibility: visible; }
+.kx-static .kx-hud, .kx-static .kx-laser { display: none; }
+
+/* 3) border light that follows the cursor */
+.kx-glow { position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none; z-index: 4; opacity: 0;
+  transition: opacity .35s ease;
+  background: radial-gradient(260px circle at var(--kx, 50%) var(--ky, 50%), #e8ffb0, #c6f06a 25%, rgba(142,230,184,.35) 50%, transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude; }
+.kx-host:hover > .kx-glow, .kx-host:focus-visible > .kx-glow { opacity: 1; }
+
+/* 4) words light up while scrolling */
+.kx-word { opacity: .16; transition: opacity .35s ease, text-shadow .5s ease; }
+.kx-word.kx-lit { opacity: 1; }
+.kx-word.kx-edge { text-shadow: 0 0 22px rgba(198,240,106,.85); }
+
+/* 5) light beam that draws between sections */
+.kx-beam { position: absolute; top: -1px; left: 0; width: 100%; height: 1px; z-index: 3; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(198,240,106,.85), transparent);
+  transform: scaleX(0); transition: transform 1.4s cubic-bezier(.16,1,.3,1); }
+.kx-beam::after { content: ''; position: absolute; top: -2px; left: 0; width: 90px; height: 5px; border-radius: 9px;
+  background: #e8ffb0; filter: blur(3px); opacity: 0; }
+.kx-beam.kx-on { transform: scaleX(1); }
+.kx-beam.kx-on::after { animation: kx-comet 2.2s .5s cubic-bezier(.6,0,.3,1); }
+@keyframes kx-comet { 0% { left: 0; opacity: 0; } 20% { opacity: 1; } 100% { left: calc(100% - 90px); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .kx-word { opacity: 1; }
+  .kx-beam { transform: none; transition: none; }
+}
